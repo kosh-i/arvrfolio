@@ -1,293 +1,151 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AR/VR Portfolio — Immersive Experience Designer</title>
-  <meta name="description" content="Portfolio showcasing cutting-edge AR/VR projects — augmented reality, virtual reality, and spatial computing experiences." />
+  <title>Konsham Korounganba — AR/VR Artist & Designer</title>
+  <meta name="description" content="Portfolio of Konsham Korounganba — AR/VR artist and game designer pursuing BCA." />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Instrument+Serif&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="/src/style.css" />
 </head>
+
 <body>
+
   <!-- Navbar -->
   <nav id="navbar" class="navbar">
-    <a href="#hero" class="nav-logo">
-      <span class="logo-icon">◈</span> ARVR<span class="logo-accent">folio</span>
-    </a>
+    <a href="#" class="nav-logo">K.</a>
     <div class="nav-links">
+      <a href="#work" class="nav-link">Work</a>
       <a href="#about" class="nav-link">About</a>
-      <a href="#projects" class="nav-link">Projects</a>
-      <a href="#skills" class="nav-link">Skills</a>
-      <a href="#experience" class="nav-link">Experience</a>
       <a href="#contact" class="nav-link">Contact</a>
     </div>
     <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
+      <span></span><span></span>
     </button>
   </nav>
 
-  <!-- Mobile Menu -->
   <div id="mobile-menu" class="mobile-menu">
+    <a href="#work" class="mobile-link">Work</a>
     <a href="#about" class="mobile-link">About</a>
-    <a href="#projects" class="mobile-link">Projects</a>
-    <a href="#skills" class="mobile-link">Skills</a>
-    <a href="#experience" class="mobile-link">Experience</a>
     <a href="#contact" class="mobile-link">Contact</a>
   </div>
 
   <!-- Hero -->
   <section id="hero" class="hero">
-    <div class="hero-bg">
-      <div class="grid-overlay"></div>
-      <div class="orb orb-1"></div>
-      <div class="orb orb-2"></div>
-      <div class="orb orb-3"></div>
+    <div class="hero-center">
+      <p class="hero-eyebrow">Konsham Korounganba</p>
+      <h1 class="hero-heading">AR/VR Artist<br><span class="italic">&</span> Game Designer</h1>
     </div>
-    <div class="hero-content">
-      <p class="hero-tag">AR / VR / MR Developer</p>
-      <h1 class="hero-title">Crafting <span class="gradient-text">Immersive</span> Digital Realities</h1>
-      <p class="hero-subtitle">I design and develop spatial computing experiences that bridge the gap between the physical and digital worlds.</p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn btn-primary">View Projects</a>
-        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+    <div class="hero-bottom">
+      <div class="hero-col">
+        <p class="hero-small">Currently pursuing BCA</p>
       </div>
-      <div class="hero-stats">
-        <div class="stat"><span class="stat-num">4+</span><span class="stat-label">Projects</span></div>
-        <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Years Exp</span></div>
-        <div class="stat"><span class="stat-num">6+</span><span class="stat-label">Technologies</span></div>
+      <div class="hero-col hero-col-right">
+        <p class="hero-small">Based in India — Available for projects</p>
       </div>
     </div>
-    <div class="scroll-indicator">
-      <div class="scroll-line"></div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>Unity 3D</span><span>•</span>
+      <span>Unreal Engine</span><span>•</span>
+      <span>Blender</span><span>•</span>
+      <span>ARCore</span><span>•</span>
+      <span>Vuforia</span><span>•</span>
+      <span>C#</span><span>•</span>
+      <span>WebXR</span><span>•</span>
+      <span>Figma</span><span>•</span>
+      <span>3D Modeling</span><span>•</span>
+      <span>Shader Design</span><span>•</span>
+      <span>Unity 3D</span><span>•</span>
+      <span>Unreal Engine</span><span>•</span>
+      <span>Blender</span><span>•</span>
+      <span>ARCore</span><span>•</span>
+      <span>Vuforia</span><span>•</span>
+      <span>C#</span><span>•</span>
+      <span>WebXR</span><span>•</span>
+      <span>Figma</span><span>•</span>
+      <span>3D Modeling</span><span>•</span>
+      <span>Shader Design</span><span>•</span>
+    </div>
+  </div>
+
+  <!-- Work -->
+  <section id="work" class="section">
+    <div class="container">
+      <div class="section-header">
+        <p class="label">Featured Work</p>
+        <h2 class="heading-2">Selected Projects</h2>
+      </div>
+
+      <div class="work-list">
+        <a href="#" class="work-item" id="project-1">
+          <div class="work-img">
+            <img src="/images/project-ar-spatial.png" alt="Neon Synthesis" loading="lazy" />
+          </div>
+          <div class="work-info">
+            <span class="work-tag">AR Installation</span>
+            <h3 class="work-title">Neon Synthesis</h3>
+            <p class="work-desc">A responsive spatial soundscape that reacts to physical movement. Showcased at XR
+              Festival 2025.</p>
+            <span class="work-arrow">→</span>
+          </div>
+        </a>
+
+        <a href="#" class="work-item" id="project-2">
+          <div class="work-img">
+            <img src="/images/project-vr-experience.png" alt="Ethos Garden" loading="lazy" />
+          </div>
+          <div class="work-info">
+            <span class="work-tag">VR Experience</span>
+            <h3 class="work-title">Ethos Garden</h3>
+            <p class="work-desc">An immersive journey through digital biomes for meditative focus. Built with Unity &
+              OpenXR.</p>
+            <span class="work-arrow">→</span>
+          </div>
+        </a>
+
+        <a href="#" class="work-item" id="project-3">
+          <div class="work-img">
+            <img src="/images/project-game-prototype.png" alt="Kinetic Void" loading="lazy" />
+          </div>
+          <div class="work-info">
+            <span class="work-tag">Game Prototype</span>
+            <h3 class="work-title">Kinetic Void</h3>
+            <p class="work-desc">A high-speed physics-based mechanic test using hand tracking. 95% player precision
+              achieved.</p>
+            <span class="work-arrow">→</span>
+          </div>
+        </a>
+      </div>
     </div>
   </section>
 
   <!-- About -->
-  <section id="about" class="section about">
+  <section id="about" class="section section-dark">
     <div class="container">
-      <p class="section-tag">About Me</p>
-      <h2 class="section-title">Passionate about building the <span class="gradient-text">future of interaction</span></h2>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>I'm an AR/VR developer with a deep passion for creating immersive experiences that push the boundaries of human-computer interaction. With expertise spanning Unity, Unreal Engine, and web-based XR frameworks, I bring ideas to life in three dimensions.</p>
-          <p>My work focuses on practical applications of spatial computing — from enterprise training simulations to consumer AR applications that enhance everyday experiences. I believe the best immersive experiences are those that feel natural and intuitive.</p>
-          <p>When I'm not building in virtual worlds, you'll find me exploring the latest in computer vision, machine learning, and real-time rendering technologies.</p>
-        </div>
-        <div class="about-highlights">
-          <div class="highlight-card">
-            <div class="highlight-icon">🥽</div>
-            <h3>VR Development</h3>
-            <p>Immersive training, simulation, and entertainment experiences for Meta Quest & SteamVR.</p>
-          </div>
-          <div class="highlight-card">
-            <div class="highlight-icon">📱</div>
-            <h3>AR Applications</h3>
-            <p>Mobile AR solutions using ARKit, ARCore, and WebXR for real-world augmentation.</p>
-          </div>
-          <div class="highlight-card">
-            <div class="highlight-icon">🌐</div>
-            <h3>Spatial Computing</h3>
-            <p>Mixed reality interfaces for Apple Vision Pro, HoloLens, and spatial web platforms.</p>
+      <div class="about-layout">
+        <div class="about-left">
+          <div class="about-photo">
+            <img src="/images/profile.jpg" alt="Konsham Korounganba" />
           </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects -->
-  <section id="projects" class="section projects">
-    <div class="container">
-      <p class="section-tag">Featured Work</p>
-      <h2 class="section-title">Selected <span class="gradient-text">Projects</span></h2>
-      <div class="projects-grid">
-
-        <article class="project-card" id="project-1">
-          <div class="project-image">
-            <img src="/images/project-ar-furniture.png" alt="AR Furniture Placement App" loading="lazy" />
-            <div class="project-overlay">
-              <span class="project-category">Augmented Reality</span>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>AR Furniture Visualizer</h3>
-            <p>A mobile AR application that lets users place and customize 3D furniture in their real space before purchasing. Built with ARCore/ARKit.</p>
-            <div class="project-tech">
-              <span>Unity</span><span>ARFoundation</span><span>C#</span><span>Blender</span>
-            </div>
-            <div class="project-links">
-              <a href="#" class="project-link">View Case Study →</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card" id="project-2">
-          <div class="project-image">
-            <img src="/images/project-vr-training.png" alt="VR Industrial Training" loading="lazy" />
-            <div class="project-overlay">
-              <span class="project-category">Virtual Reality</span>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>VR Safety Training Simulator</h3>
-            <p>An immersive VR training platform for industrial safety procedures, featuring haptic feedback and real-time performance analytics.</p>
-            <div class="project-tech">
-              <span>Unreal Engine</span><span>C++</span><span>OpenXR</span><span>Meta Quest</span>
-            </div>
-            <div class="project-links">
-              <a href="#" class="project-link">View Case Study →</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card" id="project-3">
-          <div class="project-image">
-            <img src="/images/project-mr-spatial.png" alt="MR Spatial Dashboard" loading="lazy" />
-            <div class="project-overlay">
-              <span class="project-category">Mixed Reality</span>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>Spatial Data Dashboard</h3>
-            <p>A mixed reality data visualization tool that renders 3D charts and analytics in physical office spaces using spatial anchors.</p>
-            <div class="project-tech">
-              <span>visionOS</span><span>RealityKit</span><span>Swift</span><span>SwiftUI</span>
-            </div>
-            <div class="project-links">
-              <a href="#" class="project-link">View Case Study →</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card" id="project-4">
-          <div class="project-image">
-            <img src="/images/project-ar-navigation.png" alt="AR Navigation App" loading="lazy" />
-            <div class="project-overlay">
-              <span class="project-category">Augmented Reality</span>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>AR Wayfinding System</h3>
-            <p>An indoor/outdoor AR navigation app with real-time holographic directional cues and POI overlays using computer vision.</p>
-            <div class="project-tech">
-              <span>WebXR</span><span>Three.js</span><span>TensorFlow</span><span>Node.js</span>
-            </div>
-            <div class="project-links">
-              <a href="#" class="project-link">View Case Study →</a>
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Skills -->
-  <section id="skills" class="section skills">
-    <div class="container">
-      <p class="section-tag">Expertise</p>
-      <h2 class="section-title">Tools & <span class="gradient-text">Technologies</span></h2>
-      <div class="skills-grid">
-        <div class="skill-group">
-          <h3 class="skill-group-title">Engines & Frameworks</h3>
-          <div class="skill-items">
-            <div class="skill-item"><span class="skill-dot"></span>Unity 3D</div>
-            <div class="skill-item"><span class="skill-dot"></span>Unreal Engine</div>
-            <div class="skill-item"><span class="skill-dot"></span>WebXR / Three.js</div>
-            <div class="skill-item"><span class="skill-dot"></span>ARFoundation</div>
-            <div class="skill-item"><span class="skill-dot"></span>RealityKit</div>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3 class="skill-group-title">Languages</h3>
-          <div class="skill-items">
-            <div class="skill-item"><span class="skill-dot"></span>C# / .NET</div>
-            <div class="skill-item"><span class="skill-dot"></span>C++</div>
-            <div class="skill-item"><span class="skill-dot"></span>Python</div>
-            <div class="skill-item"><span class="skill-dot"></span>JavaScript / TS</div>
-            <div class="skill-item"><span class="skill-dot"></span>Swift</div>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3 class="skill-group-title">Platforms</h3>
-          <div class="skill-items">
-            <div class="skill-item"><span class="skill-dot"></span>Meta Quest 3</div>
-            <div class="skill-item"><span class="skill-dot"></span>Apple Vision Pro</div>
-            <div class="skill-item"><span class="skill-dot"></span>HoloLens 2</div>
-            <div class="skill-item"><span class="skill-dot"></span>ARKit / ARCore</div>
-            <div class="skill-item"><span class="skill-dot"></span>SteamVR</div>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3 class="skill-group-title">Design & 3D</h3>
-          <div class="skill-items">
-            <div class="skill-item"><span class="skill-dot"></span>Blender</div>
-            <div class="skill-item"><span class="skill-dot"></span>Figma</div>
-            <div class="skill-item"><span class="skill-dot"></span>Substance Painter</div>
-            <div class="skill-item"><span class="skill-dot"></span>Shader Graph</div>
-            <div class="skill-item"><span class="skill-dot"></span>Photogrammetry</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Experience -->
-  <section id="experience" class="section experience">
-    <div class="container">
-      <p class="section-tag">Journey</p>
-      <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <span class="timeline-date">2024 — Present</span>
-            <h3>XR Developer</h3>
-            <p class="timeline-company">Spatial Labs Inc.</p>
-            <p>Leading development of enterprise MR training solutions for Fortune 500 clients. Architecting cross-platform XR experiences using Unity and OpenXR.</p>
-          </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <span class="timeline-date">2023 — 2024</span>
-            <h3>AR Developer</h3>
-            <p class="timeline-company">Augment Studio</p>
-            <p>Built consumer-facing AR applications for retail and e-commerce. Developed real-time 3D product visualization tools using ARFoundation and WebXR.</p>
-          </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <span class="timeline-date">2022 — 2023</span>
-            <h3>Unity Developer Intern</h3>
-            <p class="timeline-company">ImmerseTech</p>
-            <p>Contributed to VR game prototypes and spatial UI frameworks. Gained foundational skills in 3D interaction design and real-time rendering optimization.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Testimonials -->
-  <section id="testimonials" class="section testimonials">
-    <div class="container">
-      <p class="section-tag">Feedback</p>
-      <h2 class="section-title">What People <span class="gradient-text">Say</span></h2>
-      <div class="testimonials-grid">
-        <div class="testimonial-card">
-          <p class="testimonial-text">"Exceptional spatial design instincts. The VR training simulation they built reduced our onboarding time by 40%."</p>
-          <div class="testimonial-author">
-            <div class="author-avatar">JD</div>
-            <div><strong>Jane Doe</strong><br><span>VP of Engineering, TechCorp</span></div>
-          </div>
-        </div>
-        <div class="testimonial-card">
-          <p class="testimonial-text">"Their AR furniture app transformed our customer experience. Sales conversion improved 25% after integration."</p>
-          <div class="testimonial-author">
-            <div class="author-avatar">MS</div>
-            <div><strong>Mike Smith</strong><br><span>CEO, FurnishAR</span></div>
+        <div class="about-right">
+          <p class="label">About</p>
+          <h2 class="heading-2">Konsham<br>Korounganba</h2>
+          <p class="about-bio">I'm an AR/VR artist currently pursuing my BCA, crafting immersive experiences with Unity,
+            Unreal Engine, Blender, ARCore, and Vuforia.</p>
+          <p class="about-bio">My work bridges prototypes, products, and the next generation of spatial creators —
+            turning ideas into interactive realities people can step inside.</p>
+          <div class="about-skills">
+            <span>Unity</span><span>Unreal</span><span>Blender</span><span>ARCore</span><span>Vuforia</span><span>C#</span><span>WebXR</span><span>Figma</span>
           </div>
         </div>
       </div>
@@ -295,47 +153,24 @@
   </section>
 
   <!-- Contact -->
-  <section id="contact" class="section contact">
+  <section id="contact" class="section">
     <div class="container">
-      <p class="section-tag">Let's Connect</p>
-      <h2 class="section-title">Start a <span class="gradient-text">Conversation</span></h2>
-      <div class="contact-grid">
-        <div class="contact-info">
-          <p>Interested in collaborating on an AR/VR project? Whether it's a quick question or a full project discussion, I'd love to hear from you.</p>
-          <div class="contact-links">
-            <a href="mailto:hello@arvrfolio.dev" class="contact-item" id="contact-email">
-              <span class="contact-icon">✉</span>
-              <span>hello@arvrfolio.dev</span>
-            </a>
-            <a href="https://linkedin.com" target="_blank" class="contact-item" id="contact-linkedin">
-              <span class="contact-icon">in</span>
-              <span>LinkedIn</span>
-            </a>
-            <a href="https://github.com" target="_blank" class="contact-item" id="contact-github">
-              <span class="contact-icon">⌘</span>
-              <span>GitHub</span>
-            </a>
-            <a href="https://twitter.com" target="_blank" class="contact-item" id="contact-twitter">
-              <span class="contact-icon">𝕏</span>
-              <span>Twitter / X</span>
-            </a>
+      <div class="contact-layout">
+        <div class="contact-left">
+          <p class="label">Get in Touch</p>
+          <h2 class="heading-xl">Let's<br>create.</h2>
+        </div>
+        <div class="contact-right">
+          <p class="contact-desc">Available for freelance immersive projects, spatial experience design, and creative
+            technology consultations.</p>
+          <a href="mailto:konshamHelio@gmail.com" class="contact-email" id="contact-email">konshamHelio@gmail.com</a>
+          <div class="contact-socials">
+            <a href="https://github.com/konsamkorou4-bot" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://x.com/KorouKonsa49606" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
           </div>
         </div>
-        <form id="contact-form" class="contact-form" onsubmit="return false;">
-          <div class="form-group">
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" placeholder="Your name" required />
-          </div>
-          <div class="form-group">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" placeholder="you@example.com" required />
-          </div>
-          <div class="form-group">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project…" required></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary btn-full" id="submit-btn">Send Message</button>
-        </form>
       </div>
     </div>
   </section>
@@ -343,16 +178,12 @@
   <!-- Footer -->
   <footer class="footer">
     <div class="container footer-inner">
-      <p class="footer-logo">◈ ARVR<span class="logo-accent">folio</span></p>
-      <p class="footer-copy">© 2026 All rights reserved. Built with passion for immersive tech.</p>
-      <div class="footer-links">
-        <a href="https://github.com" target="_blank">GitHub</a>
-        <a href="https://linkedin.com" target="_blank">LinkedIn</a>
-        <a href="https://twitter.com" target="_blank">Twitter</a>
-      </div>
+      <p class="footer-copy">© 2026 Konsham Korounganba</p>
+      <p class="footer-tag">AR/VR Artist & Game Designer</p>
     </div>
   </footer>
 
   <script type="module" src="/src/main.js"></script>
 </body>
+
 </html>
