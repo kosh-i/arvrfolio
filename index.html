@@ -1,24 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Konsham Korounganba — AR/VR Artist & Designer</title>
   <meta name="description" content="Portfolio of Konsham Korounganba — AR/VR artist and game designer pursuing BCA." />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; script-src 'self' 'unsafe-inline'" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Instrument+Serif&display=swap"
-    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/src/style.css" />
 </head>
-
 <body>
+
+  <!-- Cursor follower -->
+  <div id="cursor" class="cursor"></div>
+  <div id="cursor-dot" class="cursor-dot"></div>
 
   <!-- Navbar -->
   <nav id="navbar" class="navbar">
-    <a href="#" class="nav-logo">K.</a>
+    <a href="#" class="nav-logo">K<span class="logo-dot">.</span></a>
     <div class="nav-links">
       <a href="#work" class="nav-link">Work</a>
       <a href="#about" class="nav-link">About</a>
@@ -38,87 +39,90 @@
   <!-- Hero -->
   <section id="hero" class="hero">
     <div class="hero-center">
-      <p class="hero-eyebrow">Konsham Korounganba</p>
-      <h1 class="hero-heading"><span class="gradient-text">AR/VR Artist</span><br>&amp; Game Designer</h1>
-      <p class="hero-sub">Crafting immersive spatial experiences that push the boundaries of reality.</p>
+      <div class="hero-badge">AR / VR / XR</div>
+      <h1 class="hero-heading" id="hero-text">
+        <span class="word">Konsham</span>
+        <span class="word">Korounganba</span>
+      </h1>
+      <p class="hero-sub">Immersive artist & game designer — currently pursuing BCA, building the future of spatial computing.</p>
       <div class="hero-actions">
-        <a href="#work" class="hero-btn hero-btn-primary">View My Work</a>
-        <a href="#contact" class="hero-btn hero-btn-ghost">Get in Touch <span class="arrow">→</span></a>
+        <a href="#work" class="hero-btn hero-btn-primary magnetic">Explore Work</a>
+        <a href="#contact" class="hero-btn hero-btn-ghost magnetic">Let's Talk <span class="arrow">→</span></a>
       </div>
     </div>
-    <div class="hero-glow"></div>
+    <div class="hero-grid-bg"></div>
   </section>
 
   <!-- Marquee -->
   <div class="marquee">
     <div class="marquee-track">
-      <span>Unity 3D</span><span>•</span>
-      <span>Unreal Engine</span><span>•</span>
-      <span>Blender</span><span>•</span>
-      <span>ARCore</span><span>•</span>
-      <span>Vuforia</span><span>•</span>
-      <span>C#</span><span>•</span>
-      <span>WebXR</span><span>•</span>
-      <span>Figma</span><span>•</span>
-      <span>3D Modeling</span><span>•</span>
-      <span>Shader Design</span><span>•</span>
-      <span>Unity 3D</span><span>•</span>
-      <span>Unreal Engine</span><span>•</span>
-      <span>Blender</span><span>•</span>
-      <span>ARCore</span><span>•</span>
-      <span>Vuforia</span><span>•</span>
-      <span>C#</span><span>•</span>
-      <span>WebXR</span><span>•</span>
-      <span>Figma</span><span>•</span>
-      <span>3D Modeling</span><span>•</span>
-      <span>Shader Design</span><span>•</span>
+      <span>Unity 3D</span><span class="dot">✦</span>
+      <span>Unreal Engine</span><span class="dot">✦</span>
+      <span>Blender</span><span class="dot">✦</span>
+      <span>ARCore</span><span class="dot">✦</span>
+      <span>Vuforia</span><span class="dot">✦</span>
+      <span>C#</span><span class="dot">✦</span>
+      <span>WebXR</span><span class="dot">✦</span>
+      <span>Figma</span><span class="dot">✦</span>
+      <span>3D Modeling</span><span class="dot">✦</span>
+      <span>Shader Design</span><span class="dot">✦</span>
+      <span>Unity 3D</span><span class="dot">✦</span>
+      <span>Unreal Engine</span><span class="dot">✦</span>
+      <span>Blender</span><span class="dot">✦</span>
+      <span>ARCore</span><span class="dot">✦</span>
+      <span>Vuforia</span><span class="dot">✦</span>
+      <span>C#</span><span class="dot">✦</span>
+      <span>WebXR</span><span class="dot">✦</span>
+      <span>Figma</span><span class="dot">✦</span>
+      <span>3D Modeling</span><span class="dot">✦</span>
+      <span>Shader Design</span><span class="dot">✦</span>
     </div>
   </div>
 
   <!-- Work -->
   <section id="work" class="section">
     <div class="container">
-      <div class="section-header">
-        <p class="label">Featured Work</p>
-        <h2 class="heading-2">Selected Projects</h2>
+      <div class="section-header reveal">
+        <p class="label">Selected Work</p>
+        <h2 class="heading-2">Projects</h2>
       </div>
 
       <div class="work-list">
-        <a href="#" class="work-item" id="project-1">
+        <a href="#" class="work-item reveal" id="project-1">
           <div class="work-img">
             <img src="/images/project-ar-spatial.png" alt="Neon Synthesis" loading="lazy" />
           </div>
           <div class="work-info">
+            <span class="work-num">01</span>
             <span class="work-tag">AR Installation</span>
             <h3 class="work-title">Neon Synthesis</h3>
-            <p class="work-desc">A responsive spatial soundscape that reacts to physical movement. Showcased at XR
-              Festival 2025.</p>
+            <p class="work-desc">A responsive spatial soundscape that reacts to physical movement. Showcased at XR Festival 2025.</p>
             <span class="work-arrow">→</span>
           </div>
         </a>
 
-        <a href="#" class="work-item" id="project-2">
+        <a href="#" class="work-item reveal" id="project-2">
           <div class="work-img">
             <img src="/images/project-vr-experience.png" alt="Ethos Garden" loading="lazy" />
           </div>
           <div class="work-info">
+            <span class="work-num">02</span>
             <span class="work-tag">VR Experience</span>
             <h3 class="work-title">Ethos Garden</h3>
-            <p class="work-desc">An immersive journey through digital biomes for meditative focus. Built with Unity &
-              OpenXR.</p>
+            <p class="work-desc">An immersive journey through digital biomes for meditative focus. Built with Unity & OpenXR.</p>
             <span class="work-arrow">→</span>
           </div>
         </a>
 
-        <a href="#" class="work-item" id="project-3">
+        <a href="#" class="work-item reveal" id="project-3">
           <div class="work-img">
             <img src="/images/project-game-prototype.png" alt="Kinetic Void" loading="lazy" />
           </div>
           <div class="work-info">
+            <span class="work-num">03</span>
             <span class="work-tag">Game Prototype</span>
             <h3 class="work-title">Kinetic Void</h3>
-            <p class="work-desc">A high-speed physics-based mechanic test using hand tracking. 95% player precision
-              achieved.</p>
+            <p class="work-desc">A high-speed physics-based mechanic test using hand tracking. 95% player precision achieved.</p>
             <span class="work-arrow">→</span>
           </div>
         </a>
@@ -129,7 +133,7 @@
   <!-- About -->
   <section id="about" class="section section-dark">
     <div class="container">
-      <div class="about-layout">
+      <div class="about-layout reveal">
         <div class="about-left">
           <div class="about-photo">
             <img src="/images/profile.jpg" alt="Konsham Korounganba" />
@@ -138,10 +142,8 @@
         <div class="about-right">
           <p class="label">About</p>
           <h2 class="heading-2">Konsham<br>Korounganba</h2>
-          <p class="about-bio">I'm an AR/VR artist currently pursuing my BCA, crafting immersive experiences with Unity,
-            Unreal Engine, Blender, ARCore, and Vuforia.</p>
-          <p class="about-bio">My work bridges prototypes, products, and the next generation of spatial creators —
-            turning ideas into interactive realities people can step inside.</p>
+          <p class="about-bio">I'm an AR/VR artist currently pursuing my BCA, crafting immersive experiences with Unity, Unreal Engine, Blender, ARCore, and Vuforia.</p>
+          <p class="about-bio">My work bridges prototypes, products, and the next generation of spatial creators — turning ideas into interactive realities people can step inside.</p>
           <div class="about-skills">
             <span>Unity</span><span>Unreal</span><span>Blender</span><span>ARCore</span><span>Vuforia</span><span>C#</span><span>WebXR</span><span>Figma</span>
           </div>
@@ -153,20 +155,19 @@
   <!-- Contact -->
   <section id="contact" class="section">
     <div class="container">
-      <div class="contact-layout">
+      <div class="contact-layout reveal">
         <div class="contact-left">
           <p class="label">Get in Touch</p>
-          <h2 class="heading-xl">Let's<br>create.</h2>
+          <h2 class="heading-xl">Let's<br>create<span class="logo-dot">.</span></h2>
         </div>
         <div class="contact-right">
-          <p class="contact-desc">Available for freelance immersive projects, spatial experience design, and creative
-            technology consultations.</p>
-          <a href="mailto:konshamHelio@gmail.com" class="contact-email" id="contact-email">konshamHelio@gmail.com</a>
+          <p class="contact-desc">Available for freelance immersive projects, spatial experience design, and creative technology consultations.</p>
+          <a href="mailto:konshamHelio@gmail.com" class="contact-email magnetic" id="contact-email">konshamHelio@gmail.com</a>
           <div class="contact-socials">
-            <a href="https://github.com/konsamkorou4-bot" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a href="https://x.com/KorouKonsa49606" target="_blank" rel="noopener noreferrer">X / Twitter</a>
-            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://github.com/konsamkorou4-bot" target="_blank" rel="noopener noreferrer" class="magnetic">GitHub</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="magnetic">LinkedIn</a>
+            <a href="https://x.com/KorouKonsa49606" target="_blank" rel="noopener noreferrer" class="magnetic">X / Twitter</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="magnetic">Instagram</a>
           </div>
         </div>
       </div>
@@ -211,7 +212,36 @@
     </div>
   </footer>
 
+  <!-- AI Chat Widget -->
+  <div id="chat-widget" class="chat-widget">
+    <button id="chat-toggle" class="chat-toggle magnetic" aria-label="Chat with AI assistant">
+      <svg class="chat-icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <svg class="chat-icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div id="chat-panel" class="chat-panel">
+      <div class="chat-header">
+        <div class="chat-header-info">
+          <div class="chat-avatar">K</div>
+          <div>
+            <p class="chat-name">Korou AI</p>
+            <p class="chat-status"><span class="status-dot"></span> Online</p>
+          </div>
+        </div>
+      </div>
+      <div id="chat-messages" class="chat-messages">
+        <div class="chat-msg bot">
+          <p>Hey! 👋 I'm Korou's AI assistant. Ask me anything about his work, skills, or availability!</p>
+        </div>
+      </div>
+      <form id="chat-form" class="chat-input-area">
+        <input type="text" id="chat-input" placeholder="Ask me anything..." autocomplete="off" />
+        <button type="submit" class="chat-send" aria-label="Send message">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+
   <script type="module" src="/src/main.js"></script>
 </body>
-
 </html>
